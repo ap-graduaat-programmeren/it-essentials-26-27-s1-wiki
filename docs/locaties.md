@@ -1,17 +1,10 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+## Tatooine
+Een woestijnplaneet aan de buitenrand van het sterrenstelsel. Tatooine staat vooral bekend als de thuisplaneet van Luke Skywalker en Anakin Skywalker. De planeet wordt bewoond door boeren, smokkelaars en de beruchte Jawa's.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Coruscant
+De hoofdstad van de Galactische Republiek en later het Galactisch Keizerrijk. Deze planeet is volledig bedekt met één grote stad. Het is de thuisbasis van de Jedi-tempel en de Senaat.
 
-## VUL AAN
-
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
-
-## VUL AAN
-
-VUL AAN
-
-## VUL AAN
-
-VUL AAN
+## De Death Star
+Een gigantisch ruimtestation dat lijkt op een kleine maan. Het is gebouwd door het Galactisch Keizerrijk en beschikt over een superlaser die hele planeten kan vernietigen.
