@@ -3,6 +3,7 @@ Personages uit Supernatural
 De belangrijkste personages uit dit universum en hun rollen
 
 |---|---|---|
+
 | Dean Winchester            | Hoofdrol                     | seizoen 1 aflevering 1  |
 | Samuel (Sam) Winchester    | Hoofdrol                     | seizoen 1 aflevering 1  |
 | John Winchester            | terugkerende karakter        | seizoen 1 aflevering 1  |
