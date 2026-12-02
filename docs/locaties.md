@@ -2,16 +2,14 @@
 
 De plaatsen waar dit universum zich afspeelt.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+Lawrence, Kansas:
+Dit is de geboorteplaats van Dean en Sam. Vele gebeurtenissen hebben een connectie tot deze plaats of het nu door personen is of door vorige gebeurtenissen dat hier gebeurde. 
 
-## VUL AAN
+Palo Alto, California:
+Dit is de plaats waar het verhaal start. Sam ging hier naar Stanford University samen met zijn lief Jessica. Het komt vaak voor in vermelding.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+Sioux Falls, South Dakota:
+Dit is de stad waar Bobby Singer verblijft. Hier gebeuren vele paranormale dingen en komt vaker terug in latere seizoenen.
 
-## VUL AAN
-
-VUL AAN
-
-## VUL AAN
-
-VUL AAN
+Harvelle's Roadhouse, Rural Nebraska:
+Dit is een safe haven voor hunters waar John vaak ging. In seizoen 2 komt deze vaak voor omdat Jo de dochter van de eigenaar is.
