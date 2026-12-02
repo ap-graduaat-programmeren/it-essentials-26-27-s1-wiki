@@ -9,4 +9,3 @@ Al reizend door Amerika in Deans zwarte Chevrolet Impala meer bekend als Baby ja
 Onderweg ontdekken ze geheimen over hun familie, hun verleden en de bovennatuurlijke wereld. Naast de spannende en soms enge gebeurtenissen speelt ook de sterke band tussen de twee broers een belangrijke rol. Ze moeten elkaar vertrouwen en helpen om de vele gevaren te overleven. 
 
 Supernatural telt in totaal 15 seizoenen en heeft wereldwijd een grote groep trouwe fans opgebouwd. De serie heeft ook nog een andere franchise genaamd The Winchesters.
--
