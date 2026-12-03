@@ -13,3 +13,7 @@ Tijdens de Tweede Tovenaarsoorlog werd Hogwarts het toneel van een grote strijd 
 ## Belang van Hogwarts
 
 Hogwarts blijft een van de meest gerespecteerde magische scholen en vormt generaties jonge heksen en tovenaars.
+
+## Invloed op de tovenaarswereld
+
+Hogwarts heeft door de eeuwen heen veel invloed gehad op de ontwikkeling van de tovenaarswereld en blijft een belangrijke plaats voor onderwijs en onderzoek.
