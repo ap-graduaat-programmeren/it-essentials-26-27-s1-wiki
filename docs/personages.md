@@ -10,3 +10,4 @@ De belangrijkste personages uit dit universum.
 | Canute | Deense prins die later koning wordt | Aflevering 4|
 | Bjorn | Trouwe krijger en rechterhand van Askeladd | Aflevering 1 |
 | Leif Erikson | Ontdekkingsreiziger en vriend van Throfinns familie | Aflevering 1 |
+| Einar | Voormalige slaaf en goede vriend van Thorfinn | Aflevering 25 |
