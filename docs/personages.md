@@ -1,11 +1,9 @@
-# Personages
+# personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Naam | Beschrijving |
+|-------|-------------|
+| Harry Potter | De hoofdrolspeler van het verhaal. |
+| Hermione Granger | Een van Harry's beste vrienden. |
+| Ron Weasley | Harry's beste vriend en lid van de familie Weasley. |
+| Albus Dumbledore | Het schoolhoofd van Zweinstein. |
+| Lord Voldemort | De belangrijkste tegenstander van Harry. |
