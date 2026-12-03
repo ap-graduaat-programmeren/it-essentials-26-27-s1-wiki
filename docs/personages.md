@@ -2,10 +2,8 @@
 
 De belangrijkste personages uit dit universum.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
 | Naam | Rol | Eerste verschijning |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Thorfinn | Hoofdpersonage en jonge Vikingkrijger | Aflevering 1 |
+| Thors | Vader van Thorfinn en legendarische krijger | Aflevering 1 |
+| Askeladd | Leider van een Vikingbende en mentor/rivaal van Thorfinn | Aflevering 1 |
