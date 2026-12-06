@@ -30,3 +30,17 @@ Een ingevulde wiki over Harry Potter zou beginnen met een inleiding als deze:
 > Deze wiki verzamelt de personages en locaties uit de boekenreeks van J.K. Rowling. Het verhaal speelt zich af in een verborgen magische wereld die naast de gewone wereld bestaat, met Zweinsteins Hogeschool voor Hekserij en Hocus-Pocus als middelpunt. De reeks volgt Harry Potter van zijn elfde tot zijn zeventiende, en draait rond zijn confrontatie met Voldemort.
 
 Kies gerust hetzelfde universum als een klasgenoot: enkel identieke teksten zijn een probleem.
+
+
+## Mijn Wiki
+
+> # VALORANT – De wereld van tactiek, actie en teamwork
+>
+>VALORANT is een tactische first-person shooter (FPS) ontwikkeld door Riot Games en uitgebracht in 2020.
+In deze game nemen twee teams van vijf spelers het tegen elkaar op.
+Het ene team probeert een bom, genaamd de Spike, te plaatsen en te laten ontploffen.
+Het andere team moet dit proberen te voorkomen of de Spike onschadelijk maken.
+Elke speler kiest een personage, ook wel een Agent genoemd, met unieke vaardigheden en eigenschappen.
+Samenwerking, communicatie, strategie en nauwkeurigheid zijn belangrijk om wedstrijden te winnen.
+De game bevat verschillende speelbare maps, wapens en spelmodi.
+In deze wiki ontdek je meer over de Agents, wapens, maps, spelregels en strategieën van VALORANT.
