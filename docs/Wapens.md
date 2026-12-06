@@ -14,5 +14,25 @@ Voor spelers die graag vanop grote afstand schieten, is er de Operator. Dit krac
 
 
 
-Tot slot moet je in VALORANT rekening houden met je beschikbare geld. Na elke ronde verdien je credits waarmee je wapens en beschermende schilden kunt kopen. Een goede wapenkeuze en slim omgaan met je geld kunnen het verschil maken tussen winnen en verliezen. Daarom is kennis van de verschillende wapens belangrijk voor iedere VALORANT-speler.
+Tot slot moet je in VALORANT rekening houden met je beschikbare geld. Na elke ronde verdien je credits waarmee je wapens en beschermende schilden kunt kopen. Een goede wapenkeuze en slim omgaan met je geld kunnen het verschil maken tussen winnen en verliezen. Daarom is kennis van de verschillende wapens belangrijk voor iedere VALORANT-speler. 
+
+
+
+Credits en wapens kopen:
+
+Aan het begin van elke ronde krijgen spelers credits. Met deze credits kunnen ze wapens, schilden en vaardigheden kopen. Het is belangrijk om verstandig met je geld om te gaan. Soms is het beter om een goedkopere uitrusting te kopen, zodat je in de volgende ronde voldoende geld hebt voor betere wapens.
+
+
+
+Interessante weetjes
+
+\- De Vandal en Phantom zijn twee van de meest gebruikte geweren.
+
+\- De Operator kan een tegenstander met één schot uitschakelen bij een treffer op het lichaam of hoofd.
+
+\- De Classic is het standaardpistool waarmee iedere speler begint.
+
+\- Sommige wapens hebben een alternatieve schietmodus.
+
+\- Wapenskins kunnen erg zeldzaam en duur zijn.
 
