@@ -1,11 +1,11 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
+Hieronder vind je een overzicht van vijf speelbare Agents uit het Valorant-universum:
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Personage  | Rol        | Oorsprong        | Kracht / Vaardigheid                                                            |
+| :--------- | :--------- | :--------------- | :------------------------------------------------------------------------------ |
+| **Jett**   | Duelist    | Zuid-Korea       | Maakt gebruik van windkracht voor extreme wendbaarheid en snelheid.             |
+| **Sage**   | Sentinel   | China            | Beheerst orb-technologie voor genezing, vertraging en ijsbarrières.             |
+| **Sova**   | Initiator  | Rusland          | Expert in tracking en boogschieten met geavanceerde recon-pijlen.               |
+| **Viper**  | Controller | Verenigde Staten | Specialist in chemische wapens, giftige gasses en rookschermen.                 |
+| **Cypher** | Sentinel   | Marokko          | Een informatiemakelaar die camera's en vallen inzet om vijanden te bespioneren. |
