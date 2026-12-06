@@ -1,17 +1,7 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+Valorant kent verschillende strijdtonelen verspreid over de hele wereld (en daarbuiten). Hier zijn drie bekende locaties:
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
-
-## VUL AAN
-
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
-
-## VUL AAN
-
-VUL AAN
-
-## VUL AAN
-
-VUL AAN
+- **Ascent (Italië):** Een pittoreske, deels zwevende stad met klassieke Italiaanse architectuur. De map staat bekend om de mechanische deuren die spelers kunnen sluiten en openen om tactische controle te krijgen over de mid-sectie.
+- **Bind (Marokko):** Een woestijngebied met twee unieke eenrichtings-teleporters (teleporters). Deze teleporters laten spelers direct van de ene kant van de map naar de andere reizen, wat zorgt voor snelle rotaties en verrassende aanvallen.
+- **Icebox (Rusland):** Een verlaten en ijskoude onderzoekscabine van de corporatie Kingdom, gelegen in het noordpoolgebied. Deze map kenmerkt zich door verticale gameplay, metalen containers, ziplines en krappe hoeken.
