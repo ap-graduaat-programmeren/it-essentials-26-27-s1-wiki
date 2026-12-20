@@ -19,3 +19,10 @@ De verschillende locaties brengen de personages samen. Ze leren elkaar kennen, b
 ## Onze boodschap
 
 Ghoul Gallery draait om creativiteit, vriendschap en jezelf durven zijn. Er bestaat niet één perfecte stijl. Iedereen mag anders zijn en zijn eigen verhaal vertellen.
+## Vriendschap en avonturen
+
+De tien personages hebben allemaal verschillende talenten. Samen vormen ze een bijzondere groep. Vampira vertelt graag spannende verhalen over het verleden. Moonlight kijkt vaak naar de sterren en ontdekt nieuwe geheimen. Crystal verzamelt mooie edelstenen en deelt haar kennis met anderen.
+
+Rosalia zorgt voor bloemen in de tuin. Emerald helpt de natuur en beschermt de groene omgeving. Angel probeert iedereen te helpen wanneer er problemen zijn. Scarlet houdt van mode en organiseert bijzondere evenementen. Lilith en Shadow zijn moedig en beschermen hun vrienden. Midnight brengt rust wanneer iedereen druk is.
+
+Hoewel de personages verschillend zijn, respecteren ze elkaar. Hun avonturen laten zien dat samenwerken belangrijk is.
